@@ -52,7 +52,7 @@ export default function PlayersPage() {
 
   async function loadPlayers() {
     setLoading(true);
-    const res = await api("GET", "/players?page=0&size=100");
+    const res = await api("GET", "/players?page=0&size=10");
     const list = res.ok ? res.data?.content ?? res.data ?? [] : [];
     setPlayers(list);
     setLoading(false);
